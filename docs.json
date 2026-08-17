@@ -14,7 +14,23 @@
         "group": "Task Management",
         "pages": [
           "index",
-          "creating-a-task"
+          "creating-a-task",
+          "using-my-tasks",
+          "working-on-a-task",
+          "viewing-and-responding-to-approvals"
+        ]
+      },
+      {
+        "group": "Collaboration",
+        "pages": [
+          "using-conversations",
+          "adding-and-using-favourites"
+        ]
+      },
+      {
+        "group": "Support",
+        "pages": [
+          "julley-support"
         ]
       }
     ]

@@ -1,0 +1,166 @@
+---
+title: "Viewing and Responding to Approvals"
+description: "How task owners send work for approval and how approvers review, approve or reject requests."
+---
+
+<Info>
+  **Document ID** TMS-UG-003 · **Version** 1.0 · **Effective Date** 8 August 2026 · **Audience** Task owners and approvers
+</Info>
+
+**What this guide covers:** where approval requests are received, how an Approval Line is selected, how a task is sent for approval, and how an approver approves or rejects the request.
+
+## 1. Where to find approval requests
+
+Approval requests are available from **My Tasks → Approvals**. The number shown beside Approvals indicates requests waiting for action.
+
+<Frame caption="Figure 1. My Tasks → Approvals.">
+  <img src="/images/viewing-and-responding-to-approvals/my-tasks-approvals.png" alt="My Tasks → Approvals" />
+</Frame>
+
+## 2. When is an approval request created?
+
+<Steps>
+  <Step title="Approval Line is defined">
+    While creating the task, choose None, Reporter Approval or Direct Approver.
+  </Step>
+  <Step title="Task work is completed">
+    The task owner completes the required work and adds the comments or attachments needed for review.
+  </Step>
+  <Step title="Task is sent for approval">
+    The task owner changes the status to Approval Required. The request is then sent to the configured approval line.
+  </Step>
+</Steps>
+
+<Warning>
+  **Key rule**: a task configured to require approval cannot be closed until the required approval is received from the configured approver.
+</Warning>
+
+## 3. Select the Approval Line while creating a task
+
+Use the **Approval Line** field in the Create New Task form to define whether the task needs approval before closure.
+
+<Frame caption="Figure 2. Approval Line options in the Create New Task form.">
+  <img src="/images/viewing-and-responding-to-approvals/approval-line-options.png" alt="Approval Line options in the Create New Task form" />
+</Frame>
+
+| Approval Line | When to use it |
+| --- | --- |
+| **None** | Use when the task does not require an approval before closure. |
+| **Reporter Approval** | Use when the task Reporter must review and approve the completed task. |
+| **Direct Approver** | Use when a specific approver should review the task. Any company member can be selected; the approver is not limited to the project team. |
+
+<Note>
+  **System behaviour**: as described in the current workflow, if the configured approver and the Reporter are the same person, the task is auto-approved.
+</Note>
+
+## 4. Send a completed task for approval
+
+Before requesting approval, add all required work details, comments and supporting attachments. Then change the task status to **Approval Required**.
+
+<Frame caption="Figure 3. Status → Approval Required.">
+  <img src="/images/viewing-and-responding-to-approvals/status-approval-required.png" alt="Status → Approval Required" />
+</Frame>
+
+<Steps>
+  <Step title="Complete the work">
+    Finish the task and ensure the expected output is ready.
+  </Step>
+  <Step title="Add review evidence">
+    Add the comments, notes and attachments needed for review.
+  </Step>
+  <Step title="Choose Approval Required">
+    Open Status and select Approval Required.
+  </Step>
+  <Step title="Approval is triggered">
+    The request is sent to the approver defined in the Approval Line.
+  </Step>
+</Steps>
+
+## 5. View pending approvals
+
+Open **My Tasks → Approvals → Pending** to view approval requests awaiting your action.
+
+<Frame caption="Figure 4. Pending approval requests and Approve/Reject actions.">
+  <img src="/images/viewing-and-responding-to-approvals/pending-approvals-list.png" alt="Pending approval requests and Approve/Reject actions" />
+</Frame>
+
+| Control | Purpose |
+| --- | --- |
+| **Pending** | Shows approval requests currently waiting for your action. |
+| **History** | Provides access to approval requests that have already been acted on. |
+| **Search / Filter / Group by** | Use these controls to narrow or organize the approval list. |
+| **Columns** | Choose the information you want displayed in the approval list. |
+| **Green ✓** | Approve the request. |
+| **Red ✕** | Reject the request. |
+
+## 6. Approve a request
+
+<Steps>
+  <Step title="Review the task">
+    Review the task details, comments and attachments provided for approval.
+  </Step>
+  <Step title="Approve">
+    Click the green ✓ action for the required request.
+  </Step>
+  <Step title="Task closes">
+    Once approval is given, the approved task is closed.
+  </Step>
+</Steps>
+
+<Note>
+  **Before approving**: confirm that the required work is complete and that the evidence provided is sufficient for closure.
+</Note>
+
+## 7. Reject a request
+
+If further action is required before the task can be closed, select the red **✕** action. Enter a reason for rejection; comments can be added when additional explanation is useful.
+
+<Frame caption="Figure 5. Rejection requires a reason; comments are optional.">
+  <img src="/images/viewing-and-responding-to-approvals/reject-request-reason.png" alt="Rejection requires a reason; comments are optional" />
+</Frame>
+
+<Steps>
+  <Step title="Reject">
+    Click the red ✕ action for the approval request.
+  </Step>
+  <Step title="Enter the reason">
+    Provide the reason for rejection so the task owner understands what must be corrected.
+  </Step>
+  <Step title="Task owner takes action">
+    The task owner receives the rejection reason, performs the required changes and updates the task.
+  </Step>
+  <Step title="Resend for approval">
+    After corrections are complete, set the task to Approval Required again to send a new approval request.
+  </Step>
+</Steps>
+
+## 8. Approval lifecycle
+
+| Stage | What happens |
+| --- | --- |
+| **Task creation** | Approval Line is set to None, Reporter Approval or Direct Approver. |
+| **Work completion** | Task owner completes the task and adds comments/attachments required for review. |
+| **Approval request** | Task owner selects Approval Required; the configured approver receives the request. |
+| **Approved** | The task closes. |
+| **Rejected** | The reason is sent to the task owner; the task is corrected and can be resubmitted for approval. |
+
+## 9. Before sending or responding to an approval
+
+- [ ] The correct Approval Line was selected for the task
+- [ ] All required work is complete before requesting approval
+- [ ] Relevant comments and supporting attachments are added
+- [ ] The approver has enough information to make a decision
+- [ ] If rejected, the rejection reason has been addressed before resubmitting
+
+## 10. Common issues
+
+| Issue | What to check or do |
+| --- | --- |
+| **Approval request is not visible** | Confirm that the task has an approval line and that its status was changed to Approval Required. |
+| **Task does not close** | Check whether the required approval is still pending or was rejected. |
+| **Request was rejected** | Read the rejection reason, complete the required correction and resend the task for approval. |
+| **Task was auto-approved** | Check whether the configured approver and Reporter are the same person. |
+
+<Tip>
+  **Best practice**: send a task for approval only after the task record contains enough comments and supporting evidence for the approver to review it without needing separate follow-up.
+</Tip>
